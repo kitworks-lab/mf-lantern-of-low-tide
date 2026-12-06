@@ -1,0 +1,55 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #1c2d3f 0%, #0b131e 78%, #070c14 100%);
+  color: #f3e8d2;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#viewport {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+#stage-frame {
+  position: relative;
+  width: min(100vw - 16px, calc((100vh - 16px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  max-width: 1280px;
+  max-height: 720px;
+  border: 2px solid #8a6c40;
+  border-radius: 4px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(240, 198, 122, 0.22) inset;
+  background: #0d1722;
+  overflow: hidden;
+}
+
+#stage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: none;
+  outline: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
